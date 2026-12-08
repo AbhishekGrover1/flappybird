@@ -12,7 +12,7 @@ This repository has two parts that share one game but run independently:
 <img src="https://img.shields.io/badge/pygame-2.5-F5D415?style=flat-square" height="40">
 <img src="https://img.shields.io/badge/license-MIT-7C3AED?style=flat-square" height="40">
 
-## 🎮 Play It
+## 🎮 Play It 
 
 Press **Space** or **⬆ Arrow** to flap. Click or tap works too. Score goes up by exactly 1 each time you clear a pair of pipes. Hit a pipe or the ground and it's Game Over — press the flap key again to start a new run.
 
